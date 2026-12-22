@@ -1,0 +1,9 @@
+﻿pandas
+pyarrow
+requests
+pydantic
+matplotlib
+pytest
+anthropic
+scikit-learn
+python-dotenv
